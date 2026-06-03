@@ -4,22 +4,40 @@ mizunomi32 のエージェントスキル集。スキルは `skills/` 配下の�
 
 ## インストール
 
-Claude Code 内で、このリポジトリをマーケットプレイスとして追加し、プラグインをインストールします。
+Claude Code 内で、このリポジトリをマーケットプレイス（名前: `skills`）として追加し、プラグイン `mizunomi32-skills` をインストールします。
 
 ```
 /plugin marketplace add mizunomi32/skills
-/plugin install mizunomi32-skills
+/plugin install mizunomi32-skills@skills
 ```
 
-インストール後、登録された各スキルが Claude Code で利用可能になります（`engineering` / `productivity` / `misc` バケットのスキル）。`personal` と `in-progress` のスキルは配布対象外です。
+インストール後、登録された18スキルが Claude Code で利用可能になります（`engineering` / `productivity` / `misc` バケット）。`personal` と `in-progress` のスキルは配布対象外です。
 
-更新するには、マーケットプレイスを更新してから再インストールします。
+### 更新
+
+マーケットプレイスのカタログを更新してから、プラグインを最新版に更新します。
 
 ```
-/plugin marketplace update mizunomi32-skills
+/plugin marketplace update skills
+/plugin update mizunomi32-skills@skills
 ```
 
-ローカルでの動作確認は、リポジトリのパスを直接指定します。
+### アンインストール
+
+```
+/plugin uninstall mizunomi32-skills@skills
+```
+
+### ローカルでの動作確認
+
+リポジトリを clone 済みなら、パスから直接マーケットプレイスを追加できます。
+
+```
+claude plugin marketplace add ./
+claude plugin install mizunomi32-skills@skills
+```
+
+または一時的に読み込んで試すだけなら次のように起動します。
 
 ```
 claude --plugin-dir /path/to/skills

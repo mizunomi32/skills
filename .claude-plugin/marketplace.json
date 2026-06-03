@@ -1,0 +1,13 @@
+{
+  "name": "skills",
+  "owner": {
+    "name": "mizunomi32"
+  },
+  "plugins": [
+    {
+      "name": "mizunomi32-skills",
+      "source": "./",
+      "description": "mizunomi32 のエージェントスキル集（engineering / productivity / misc）"
+    }
+  ]
+}
